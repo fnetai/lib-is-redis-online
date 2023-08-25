@@ -3,5 +3,8 @@ targets:
     enabled: true
     deploy:
       params:
+        bin:
+          enabled: true
+          name: fnet-is-redis-online
         name: "@flownet/lib-is-redis-online"
-        version: 0.1.1
+        version: 0.1.8
