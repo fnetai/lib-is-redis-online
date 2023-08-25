@@ -1,0 +1,15 @@
+name: lib-is-redis-online
+dependencies:
+  - package: redis
+    version: ^3
+inputs:
+  - name: host
+    type: string
+    default: "127.0.0.1"
+    alias: h
+    describe: Redis host
+  - name: port
+    type: number
+    default: 6379
+    alias: p
+    describe: Redis port

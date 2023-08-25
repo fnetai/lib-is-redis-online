@@ -1,0 +1,7 @@
+targets:
+  - name: npm
+    enabled: true
+    deploy:
+      params:
+        name: "@flownet/lib-is-redis-online"
+        version: 0.1.1
