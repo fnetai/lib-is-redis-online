@@ -1,7 +1,8 @@
 name: lib-is-redis-online
-dependencies:
-  - package: redis
-    version: ^3
+features:
+  json: true
+  rollup_output:
+    iife: false
 inputs:
   - name: host
     type: string
