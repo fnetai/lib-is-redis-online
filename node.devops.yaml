@@ -7,7 +7,7 @@ targets:
           enabled: true
           name: fnet-is-redis-online
         name: "@flownet/lib-is-redis-online"
-        version: 0.1.12
+        version: 0.1.13
     build:
-      id: 4223d4a6-55cb-4bec-88c2-5f2665f1289e
-      ts: 1695734277520
+      id: c6P3GBxVSWsG1RmAycYjCOxU
+      ts: 1696559302016
