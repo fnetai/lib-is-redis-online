@@ -1,4 +1,8 @@
 name: lib-is-redis-online
+npm::name: "@flownet/lib-is-redis-online"
+
+s::repo.url: https://gitlab.com/fnetai/lib-is-redis-online.git
+
 features:
   json: true
   rollup_output:

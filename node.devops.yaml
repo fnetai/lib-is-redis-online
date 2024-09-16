@@ -1,13 +1,7 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        bin:
-          enabled: true
-          name: fnet-is-redis-online
-        name: "@flownet/lib-is-redis-online"
-        version: 0.1.13
-    build:
-      id: c6P3GBxVSWsG1RmAycYjCOxU
-      ts: 1696559302016
+    params:
+      bin: fnet-is-redis-online
+      name: "@flownet/lib-is-redis-online"
+      version: 0.1.14
