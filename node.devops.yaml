@@ -1,7 +1,0 @@
-targets:
-  - name: npm
-    enabled: true
-    params:
-      bin: fnet-is-redis-online
-      name: "@flownet/lib-is-redis-online"
-      version: 0.1.14

@@ -1,20 +1,9 @@
 name: lib-is-redis-online
-npm::name: "@flownet/lib-is-redis-online"
 
+ai::name: "@flownet/lib-is-redis-online"
 s::repo.url: https://gitlab.com/fnetai/lib-is-redis-online.git
 
 features:
   json: true
-  rollup_output:
-    iife: false
-inputs:
-  - name: host
-    type: string
-    default: "127.0.0.1"
-    alias: h
-    describe: Redis host
-  - name: port
-    type: number
-    default: 6379
-    alias: p
-    describe: Redis port
+  app: false
+  cli: false
