@@ -3,4 +3,4 @@ npm-publish:
   enabled: true
   version: 0.1.15
   params:
-    name: "@flownet/lib-is-redis-online"
+    name: "@fnet/is-redis-online"

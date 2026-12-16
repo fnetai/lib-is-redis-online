@@ -1,0 +1,9 @@
+name: lib-is-redis-online
+
+ai::name: "@fnet/is-redis-online"
+s::repo.url: https://github.com/fnetai/lib-is-redis-online.git
+
+features:
+  json: true
+  app: false
+  cli: false
