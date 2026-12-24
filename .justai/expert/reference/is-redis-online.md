@@ -83,7 +83,7 @@ The deploy target (`fnet/targets.yaml`, `npm-publish`) carries the version on: t
 ## Build, test and run
 
 ```sh
-fnode build          # builds .workspace/dist (esm and cjs)
+fnode build          # builds .workspace/bun/dist (esm and cjs)
 bun test test        # test/is-redis-online.test.js
 ```
 
