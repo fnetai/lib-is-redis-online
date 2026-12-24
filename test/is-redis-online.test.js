@@ -1,7 +1,7 @@
 import { test, expect } from 'bun:test';
 import { spawn, spawnSync } from 'node:child_process';
 import net from 'node:net';
-import isRedisOnline from '../.workspace/dist/default/esm/index.js';
+import isRedisOnline from '../.workspace/bun/dist/default/esm/index.js';
 
 // Port 1 on the loopback: nothing listens there, so the connection is refused at once.
 // The failure is the answer: false, not a thrown error.
